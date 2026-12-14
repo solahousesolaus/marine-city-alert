@@ -38,7 +38,7 @@ TELEGRAM_CHAT_ID = os.environ.get('TELEGRAM_CHAT_ID', '').strip()
 
 NAVER_API_URL = 'https://openapi.naver.com/v1/search/news.json'
 ANTHROPIC_API_URL = 'https://api.anthropic.com/v1/messages'
-MODEL = 'claude-sonnet-4-5'
+MODEL = 'claude-sonnet-5-5'
 
 TELEGRAM_LIMIT = 3800
 
